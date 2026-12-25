@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 368" width="1100" height="368" role="img" aria-labelledby="title desc">
+  <title id="title">A shopping decision in Stockroom</title>
+  <desc id="desc">Two cartons of oat milk remain, at the restock threshold. The last purchase was 2.19 euros per carton. Buying two for 3.50 euros comes to 1.75 euros each, about 20% less.</desc>
+  <defs>
+    <linearGradient id="area" x2="0" y2="1"><stop stop-color="#97d3ad" stop-opacity=".55"/><stop offset="1" stop-color="#97d3ad" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1100" height="368" rx="22" fill="#123f33"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#172f26">
+    <g transform="translate(38 33)">
+      <rect width="40" height="40" rx="12" fill="#28694e"/>
+      <path fill="#effff7" d="M9 13 20 7l11 6-11 6zM8 15l11 6v12L8 27z"/>
+      <path fill="#b3ec91" d="M21 21l11-6v12l-11 6z"/>
+      <path stroke="#28694e" stroke-width="2" d="m14 10 12 6"/>
+      <text x="54" y="29" fill="#fff" font-weight="bold" font-size="28" letter-spacing="-1">Stockroom</text>
+    </g>
+    <text x="1060" y="60" text-anchor="end" fill="#d0e6dc" font-size="18">A closer look at a sample purchase</text>
+    <g transform="translate(38 102)">
+      <rect width="1024" height="226" rx="18" fill="white"/>
+      <path stroke="#e3ebe6" stroke-width="2" d="M300 29v168m375-168v168"/>
+      <g transform="translate(30 28)">
+        <rect width="50" height="50" rx="14" fill="#faecd6"/>
+        <path transform="translate(8 7) scale(1.44)" d="M7 6l3-3h6l2 3v15H6V8zm0 1h11m-3 0v14M10 3l4 4M9 12h3m-3 3h2" fill="none" stroke="#995721" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="64" y="21" font-size="23" font-weight="bold">Oat milk</text>
+        <text x="64" y="45" font-size="16" fill="#556c62">1 L carton · Pantry</text>
+        <text y="97" font-size="17" fill="#556c62">On hand</text>
+        <text x="226" y="97" font-size="19" text-anchor="end" font-weight="bold">2</text>
+        <text y="128" font-size="17" fill="#556c62">Restock at</text>
+        <text x="226" y="128" font-size="19" text-anchor="end" font-weight="bold">2</text>
+        <rect y="147" width="229" height="34" rx="9" fill="#eaf4ed"/>
+        <path d="m16 164 5 5 9-11" stroke="#11674e" stroke-width="2.5" fill="none"/>
+        <text x="41" y="170" font-size="17" font-weight="bold" fill="#166349">On shopping list</text>
+      </g>
+      <g transform="translate(337 28)">
+        <text y="20" font-size="19" font-weight="bold">Price per carton</text>
+        <text x="298" y="20" font-size="15" text-anchor="end" fill="#556c62">Last 6 purchases</text>
+        <path stroke="#d5e3da" stroke-dasharray="4 4" d="M6 53H294M6 95H294M6 137H294"/>
+        <path d="M6 53 64 116 121 87 178 137 236 95 294 108V148H6Z" fill="url(#area)"/>
+        <path d="M6 53 64 116 121 87 178 137 236 95 294 108" fill="none" stroke="#16765a" stroke-width="3" stroke-linejoin="round"/>
+        <g fill="white" stroke="#16765a" stroke-width="3">
+          <circle cx="6" cy="53" r="4"/><circle cx="64" cy="116" r="4"/><circle cx="121" cy="87" r="4"/>
+          <circle cx="178" cy="137" r="4"/><circle cx="236" cy="95" r="4"/><circle cx="294" cy="108" r="4"/>
+        </g>
+        <text y="176" font-size="17" fill="#556c62">Last paid</text>
+        <text x="298" y="176" text-anchor="end" font-size="22" font-weight="bold">€2.19</text>
+      </g>
+      <g transform="translate(701 23)">
+        <rect width="297" height="180" rx="14" fill="#e9f5ec"/>
+        <text x="20" y="35" font-size="18" font-weight="bold" fill="#175e48">Best active offer</text>
+        <text x="19" y="88" font-size="39" font-weight="bold" letter-spacing="-1.5">€1.75</text>
+        <text x="128" y="87" font-size="18" fill="#466557">per carton</text>
+        <text x="20" y="121" font-size="17" fill="#466557">Sprig Market · 2 for €3.50</text>
+        <text x="20" y="156" font-size="17" fill="#175e48" font-weight="bold">20% below the last price</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; img-src 'self' data:; object-src 'none'">
+  <meta name="color-scheme" content="light">
+  <title>Stockroom · Inventory</title>
+  <link rel="icon" href="src/mark.svg">
+  <link rel="stylesheet" href="src/style.css">
+  <script defer src="src/model.js"></script>
+  <script defer src="src/icons.js"></script>
+  <script defer src="src/app.js"></script>
+</head>
+<body>
+  <header><div class="frame bar">
+    <a href="#inventory" class="brand"><img src="src/mark.svg" width="36" height="36" alt="">Stockroom</a>
+    <nav aria-label="Views" id="tabs"></nav>
+    <button id="data" data-act="data" class="quiet data"></button>
+  </div></header>
+  <main class="frame">
+    <noscript>Stockroom needs JavaScript to manage your inventory on this device.</noscript>
+    <div id="warning" role="alert" hidden></div>
+    <section class="heading">
+      <div><h1 id="title">Inventory</h1><p id="summary"></p></div>
+      <button class="primary" data-act="add" id="add"></button>
+    </section>
+    <div class="workspace">
+      <section class="list" aria-label="Products">
+        <div class="tools">
+          <label class="search"><span id="lens"></span><input id="search" type="search" placeholder="Search items or barcode" aria-label="Search items or barcode" maxlength="64"></label>
+          <select id="location" aria-label="Filter by location"></select>
+          <select id="filter" aria-label="Filter by stock level">
+            <option value="">All stock</option><option value="low">Low or out</option>
+            <option value="ok">In stock</option><option value="none">Uncounted</option>
+          </select>
+          <button id="collapse" class="icon" data-act="collapse" aria-label="Collapse all categories"></button>
+        </div>
+        <div id="products"></div>
+      </section>
+      <aside id="inspector" aria-label="Item details"></aside>
+    </div>
+    <footer><span id="storage"></span><button data-act="data" class="link">Manage data</button></footer>
+  </main>
+  <dialog id="modal" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <input type="file" accept=".json,application/json" id="upload" hidden>
+</body>
+</html>
